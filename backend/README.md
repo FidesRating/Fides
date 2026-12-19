@@ -66,6 +66,9 @@ Remote changes need the project owner's explicit approval each time. Nothing her
 **Railway**
 - Service root directory `backend`. [railway.json](railway.json) sets the start command and the health check
   (`/api/v1/health`, which does not query the database). The API and the job worker run in one service (`ROLE=all`).
+  If Railway runs `nest start` instead of the `railway.json` command (the service then answers 502), set
+  `RAILPACK_START_CMD=npm run start:prod`.
+- The frontend variables `API_URL` and `NEXT_PUBLIC_API_URL` take the API host only, without `/api/v1`.
 - Variables: `NODE_ENV=production`, `DATABASE_URL`, `DIRECT_URL`, `REDIS_URL` (reference the Redis service),
   `CORS_ORIGINS` (explicit list), `NOTICE_HOURS` (48 or more), `PRELAUNCH_MODE` (optional, before launch only), `STAFF_WALLETS`, `X_CLIENT_ID`, `X_CLIENT_SECRET`,
   `X_REDIRECT_URI`, `TOKEN_CONTRACT`, `TOKEN_RPC_URL`, `MEMBER_MIN_BALANCE`, `IP_HASH_SALT`, and `NODE_OPTIONS=--max-old-space-size=384`.

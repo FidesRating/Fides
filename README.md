@@ -47,7 +47,7 @@ FIDES follows the process of a rating agency: analysts prepare the scorecard, a 
 
 ```
 [Coverage Check] ──> [Scorecard] ──> [Rating Committee] ──> [48h Notice] ──> [Published]
-   10k+ followers      4 pillars        ≥ 3 votes without       right of           rating, outlook,
+   5k+ followers       4 pillars        ≥ 3 votes without       right of           rating, outlook,
    public data         caps · D · NR    conflicts, ±1 notch     reply              rationale, reply
                                                                                        │
                          [Appeal ◄──────────────────────────────────────────────────────┤
@@ -217,7 +217,7 @@ The seed creates a **fictional** account (`@lunar_alpha`, scorecard 66 → BBB+,
 The public API serves a small SVG badge for each rated account, at `/api/v1/badge/<handle>.svg`. It is neutral when the account is not rated or was removed.
 
 ```markdown
-![FIDES rating](https://fides-production.up.railway.app/api/v1/badge/cryptofaibik.svg)
+![FIDES rating](https://fides-production-7db6b180.up.railway.app/api/v1/badge/cryptofaibik.svg)
 ```
 
 ---
